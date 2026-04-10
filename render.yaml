@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: devmetrics-mock-api
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: REVALIDATE_SECRET
+        value: deveval-secret-2025
