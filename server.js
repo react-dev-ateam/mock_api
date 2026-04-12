@@ -63,9 +63,16 @@ const DAILY_COUNTS = [
 ];
 
 const INCIDENTS = [
-  { id: "inc_001", service_id: "svc_payments",  title: "p99 latency above SLA threshold",             severity: "high",   status: "open",         created_at: "2025-04-10T13:08:00Z", acknowledged_by: null,        acknowledged_at: null },
-  { id: "inc_002", service_id: "svc_search",    title: "Error rate elevated — 503s on search endpoint", severity: "medium", status: "open",         created_at: "2025-04-10T09:11:00Z", acknowledged_by: null,        acknowledged_at: null },
-  { id: "inc_003", service_id: "svc_auth",      title: "Elevated token refresh latency",              severity: "low",    status: "resolved",     created_at: "2025-04-09T08:00:00Z", acknowledged_by: "usr_marcus", acknowledged_at: "2025-04-09T08:22:00Z" },
+  { id: "inc_004", service_id: "svc_notifications", title: "SMS delivery failures exceeding 5%",                      severity: "high",   status: "open",     created_at: "2025-04-10T15:30:00Z", acknowledged_by: null,        acknowledged_at: null },
+  { id: "inc_005", service_id: "svc_database",        title: "Primary DB connection pool exhaustion",                 severity: "high",   status: "resolved", created_at: "2025-04-09T22:15:00Z", acknowledged_by: "usr_sarah",   acknowledged_at: "2025-04-09T22:25:00Z" },
+  { id: "inc_006", service_id: "svc_api_gateway",     title: "Rate limiting misconfiguration blocking legitimate traffic", severity: "medium", status: "open",     created_at: "2025-04-11T07:45:00Z", acknowledged_by: null,        acknowledged_at: null },
+  { id: "inc_007", service_id: "svc_billing",         title: "Invoice generation job stuck in pending state",          severity: "medium", status: "resolved", created_at: "2025-04-08T14:00:00Z", acknowledged_by: "usr_alex",    acknowledged_at: "2025-04-08T14:12:00Z" },
+  { id: "inc_008", service_id: "svc_inventory",       title: "Stock count mismatch after nightly batch sync",         severity: "low",    status: "open",     created_at: "2025-04-10T18:20:00Z", acknowledged_by: null,        acknowledged_at: null },
+  { id: "inc_009", service_id: "svc_user_profile",    title: "Avatar upload failures due to S3 permission error",     severity: "medium", status: "resolved", created_at: "2025-04-09T11:30:00Z", acknowledged_by: "usr_marcus",  acknowledged_at: "2025-04-09T11:45:00Z" },
+  { id: "inc_010", service_id: "svc_email",           title: "SMTP relay timeout causing delayed notifications",      severity: "high",   status: "open",     created_at: "2025-04-11T09:05:00Z", acknowledged_by: null,        acknowledged_at: null },
+  { id: "inc_011", service_id: "svc_cache",           title: "Redis cluster node memory pressure warning",            severity: "low",    status: "resolved", created_at: "2025-04-10T03:10:00Z", acknowledged_by: "usr_diana",   acknowledged_at: "2025-04-10T03:22:00Z" },
+  { id: "inc_012", service_id: "svc_logging",         title: "Log ingestion pipeline dropping ~10% of events",        severity: "medium", status: "open",     created_at: "2025-04-11T12:00:00Z", acknowledged_by: null,        acknowledged_at: null },
+  { id: "inc_013", service_id: "svc_scheduler",       title: "Cron job overlap causing duplicate report generation",  severity: "low",    status: "resolved", created_at: "2025-04-08T20:45:00Z", acknowledged_by: "usr_alex",    acknowledged_at: "2025-04-08T21:00:00Z" },
 ];
 
 const LEADERBOARD = [
